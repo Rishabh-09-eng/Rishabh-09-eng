@@ -22,7 +22,21 @@
 ![](https://streak-stats.demolab.com/?user=Rishabh-09-eng&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Rishabh-09-eng&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
----
-[![](https://komarev.com/ghpvc/?username=Rishabh-09-eng&icon=0&color=0)](https://visitcount.itsvg.in)
+## 🚀 Featured Projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+☕ GetMeATea
+Crowdfunding platform using Next.js, Auth.js, MongoDB and Razorpay.
+
+🎵 Beatify
+Spotify-inspired music player built with HTML, CSS and JavaScript.
+
+🔐 Vaultify
+Password manager using Node.js, Express and MongoDB.
+
+📝 Todoify
+React + Tailwind task management app.
+
+---
+
+
+

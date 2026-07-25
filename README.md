@@ -1,8 +1,15 @@
 # Hi 👋 I'm Rishabh
 
-## 🚀 About Me
+B.Tech Computer Science student focused on **Data Structures & Algorithms, Competitive Programming, and Full-Stack Development**.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=500&lines=🎓+B.Tech+CSE+Student;💻+Full+Stack+Developer;🐍+Python+Developer;🤖+AI+%26+Web+Development+Enthusiast;DSA+%7C+Competitive+Programming;Always+Learning+New+Things)](https://git.io/typing-svg)
+I enjoy building projects to understand how things work end-to-end — from frontend interfaces and APIs to databases and deployment.
+
+## 🚀 What I'm Working On
+
+- 🧠 Data Structures & Algorithms
+- 🏆 Competitive Programming
+- 🌐 Full-Stack Web Development
+- 📊 Python & Data Science
 
 ---
 
@@ -17,54 +24,57 @@
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Git](https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
-
----
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
-
----
-
-# 📊 GitHub Stats
-
-![](https://github-readme-stats.shion.dev/api?username=Rishabh-09-eng&theme=dark&hide_border=false&include_all_commits=true&count_private=false)
-
-![](https://streak-stats.demolab.com/?user=Rishabh-09-eng&theme=dark&hide_border=false)
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Rishabh-09-eng&theme=dark&hide_border=false&layout=compact)
+![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
 
 ---
 
 # 🚀 Featured Projects
 
-### 🤖 Jarvis AI Assistant
-A Python voice assistant with speech recognition, Gemini AI integration, music playback, website automation, and live news updates.
-
 ### ☕ GetMeATea
-A full-stack crowdfunding platform built with Next.js, Auth.js, MongoDB, and Razorpay.
+Full-stack crowdfunding platform built with **Next.js, MongoDB, Auth.js, and Razorpay**, featuring authentication and online payments.
+
+**[Repository](https://github.com/Rishabh-09-eng/GetMeATea) · [Live Demo](https://get-me-a-tea-mocha.vercel.app/)**
+
+### 🔗 Shortify
+Full-stack URL shortener built with **Next.js, MongoDB Atlas, and Tailwind CSS**, featuring custom short URLs, API routes, dynamic redirects, and responsive design.
+
+**[Repository](https://github.com/Rishabh-09-eng/shortify-url-shortener) · [Live Demo](https://shortify-url-shortener-dqye-sigma.vercel.app/)**
 
 ### 🔐 Vaultify
-A secure password manager built using Node.js, Express, MongoDB, and Tailwind CSS.
+Password manager built with **React, Express.js, Node.js, and MongoDB**, featuring CRUD operations and persistent storage.
+
+**[Repository](https://github.com/Rishabh-09-eng/Vaultify) · [Live Demo](https://vaultify-eight.vercel.app/)**
 
 ### 🎵 Beatify
-A Spotify-inspired music player built with HTML, CSS, and JavaScript featuring dynamic playlists and audio controls.
+Spotify-inspired music player built with **HTML, CSS, and JavaScript**, featuring dynamic song loading, audio controls, and persistent state.
+
+**[Repository](https://github.com/Rishabh-09-eng/Beatify-music-player) · [Live Demo](https://beatify-music-player.vercel.app/)**
+
+### ✅ Todoify
+Responsive task management application built with **React and Tailwind CSS**, with persistent tasks using local storage.
+
+**[Repository](https://github.com/Rishabh-09-eng/Todoify) · [Live Demo](https://todoify-eight.vercel.app/)**
 
 ---
 
-## 📚 Currently Learning
+# 📊 GitHub Stats
 
-- Data Structures & Algorithms
-- Competitive Programming
-- Python & AI Development
-- Full Stack Development
+![](https://github-readme-stats.shion.dev/api?username=Rishabh-09-eng&theme=dark&hide_border=true&include_all_commits=true&count_private=false)
+
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Rishabh-09-eng&theme=dark&hide_border=true&layout=compact)
+
+---
+
+## 🎯 Current Focus
+
+Building a strong foundation in **DSA and problem solving** while continuing to develop and deploy **full-stack applications**.
 
 ---
 
